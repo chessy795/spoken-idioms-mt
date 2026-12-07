@@ -1,0 +1,38 @@
+{
+ "zh": {
+  "inventory": 10707,
+  "idioms_heard_manual_captions": 2837,
+  "frequent": 987,
+  "rare": 1850,
+  "picked": {
+   "top": 70
+  }
+ },
+ "ja": {
+  "inventory": 2843,
+  "idioms_heard_manual_captions": 882,
+  "frequent": 384,
+  "rare": 498,
+  "picked": {
+   "top": 70
+  }
+ },
+ "ko": {
+  "inventory": 548,
+  "idioms_heard_manual_captions": 130,
+  "frequent": 84,
+  "rare": 46,
+  "picked": {
+   "top": 70
+  }
+ },
+ "en": {
+  "inventory": 4400,
+  "idioms_heard_manual_captions": 2191,
+  "frequent": 2073,
+  "rare": 118,
+  "picked": {
+   "top": 70
+  }
+ }
+}

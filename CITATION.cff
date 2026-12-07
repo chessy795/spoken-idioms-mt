@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint and this repository."
+title: "Spoken idioms in machine translation: literal errors are rare, and a dictionary-built glossary does not help (code and data)"
+type: dataset
+authors:
+  - family-names: Pang
+    given-names: Peter
+    affiliation: "Independent Researcher, Hong Kong"
+    orcid: "https://orcid.org/0009-0006-5503-0604"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: 10.5281/zenodo.24925490
+repository-code: "https://github.com/chessy795/spoken-idioms-mt"
+license: CC-BY-SA-4.0

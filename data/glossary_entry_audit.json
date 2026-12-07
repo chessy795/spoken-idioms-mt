@@ -1,0 +1,44 @@
+[
+ {
+  "item_id": "p3-en-60dfbea5",
+  "idiom": "let alone",
+  "target": "不管",
+  "flags": [
+   "wrong_sense_noted"
+  ]
+ },
+ {
+  "item_id": "p3-en-695acae2",
+  "idiom": "comfort zone",
+  "target": "[医] 舒适带",
+  "flags": [
+   "domain_tag",
+   "wrong_sense_noted"
+  ]
+ },
+ {
+  "item_id": "p3-en-bff5a7d7",
+  "idiom": "long run",
+  "target": "[计] 长时间操作, 长运行",
+  "flags": [
+   "domain_tag"
+  ]
+ },
+ {
+  "item_id": "p3-en-c5411c6f",
+  "idiom": "pro and con",
+  "target": "[法] 赞成反对, 正反论据",
+  "flags": [
+   "domain_tag"
+  ]
+ },
+ {
+  "item_id": "p3-en-fda33e98",
+  "idiom": "nowhere near",
+  "target": "离...很近",
+  "flags": [
+   "placeholder",
+   "wrong_sense_noted"
+  ]
+ }
+]

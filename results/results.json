@@ -1,0 +1,519 @@
+{
+ "judges": [
+  "haiku",
+  "gemini"
+ ],
+ "n_items": 280,
+ "judge_retest": {
+  "haiku": {
+   "items": 56,
+   "use_same": 0.929,
+   "labels": 168,
+   "L_same": 0.887,
+   "M_same": 0.964
+  }
+ },
+ "identical_outputs": {
+  "classic_vs_nextgen": 235,
+  "classic_gloss_vs_nextgen_gloss": 244,
+  "classic_vs_classic_gloss": 56,
+  "nextgen_vs_nextgen_gloss": 49,
+  "of": 280
+ },
+ "deepl_rerun_noise": {
+  "gloss_outputs_changed": 83,
+  "items_target_changed": 16,
+  "changed_on_items_with_same_target": 58,
+  "gloss_outputs_total": 560
+ },
+ "glossary_entries": {
+  "zh": 70,
+  "ja": 70,
+  "ko": 70,
+  "en": 46
+ },
+ "haiku_source_use": {
+  "figurative": 236,
+  "not_idiom": 23,
+  "literal": 21
+ },
+ "haiku_transparent_share": 0.65,
+ "haiku_identical_string_consistency_within_pass": {
+  "pairs": 703,
+  "same_labels": 703
+ },
+ "haiku_glossary_deepl_classic": {
+  "fig_with_entry": 220,
+  "fired": 182,
+  "fired_base": 27,
+  "L_up": 19,
+  "L_down": 9,
+  "fig_no_entry": 16,
+  "ctrl_not_idiom": 21,
+  "ctrl_not_idiom_changed": 12,
+  "ctrl_not_idiom_fired_gloss": 11,
+  "ctrl_not_idiom_fired_base": 3,
+  "ctrl_not_idiom_fired_net": 8,
+  "ctrl_not_idiom_wrong_base": 6,
+  "ctrl_not_idiom_wrong_gloss": 6,
+  "ctrl_not_idiom_M_broken": 0,
+  "ctrl_not_idiom_M_repaired": 0,
+  "ctrl_literal": 15,
+  "ctrl_literal_changed": 13,
+  "ctrl_literal_fired_gloss": 13,
+  "ctrl_literal_fired_base": 3,
+  "ctrl_literal_fired_net": 10,
+  "ctrl_literal_wrong_base": 0,
+  "ctrl_literal_wrong_gloss": 3,
+  "ctrl_literal_M_broken": 3,
+  "ctrl_literal_M_repaired": 0,
+  "opaque": 83,
+  "opaque_lost_base": 5,
+  "opaque_lost_gloss": 6,
+  "broken": 10,
+  "broken_fired": 6,
+  "broken_not_fired": 4,
+  "repaired": 6,
+  "lost_both": 1,
+  "mcnemar_p": 0.4545,
+  "ctrl_literal_net_wilson": [
+   0.417,
+   0.848
+  ],
+  "ctrl_literal_M_mcnemar_p": 0.25,
+  "ctrl_not_idiom_net_wilson": [
+   0.208,
+   0.591
+  ],
+  "ctrl_not_idiom_M_mcnemar_p": 1.0,
+  "L_mcnemar_p": 0.0872,
+  "broken_rate_wilson": [
+   0.025,
+   0.082
+  ]
+ },
+ "haiku_glossary_deepl_nextgen": {
+  "fig_with_entry": 220,
+  "fired": 182,
+  "fired_base": 27,
+  "L_up": 18,
+  "L_down": 9,
+  "fig_no_entry": 16,
+  "ctrl_not_idiom": 21,
+  "ctrl_not_idiom_changed": 15,
+  "ctrl_not_idiom_fired_gloss": 11,
+  "ctrl_not_idiom_fired_base": 3,
+  "ctrl_not_idiom_fired_net": 8,
+  "ctrl_not_idiom_wrong_base": 6,
+  "ctrl_not_idiom_wrong_gloss": 6,
+  "ctrl_not_idiom_M_broken": 0,
+  "ctrl_not_idiom_M_repaired": 0,
+  "ctrl_literal": 15,
+  "ctrl_literal_changed": 13,
+  "ctrl_literal_fired_gloss": 13,
+  "ctrl_literal_fired_base": 3,
+  "ctrl_literal_fired_net": 10,
+  "ctrl_literal_wrong_base": 0,
+  "ctrl_literal_wrong_gloss": 3,
+  "ctrl_literal_M_broken": 3,
+  "ctrl_literal_M_repaired": 0,
+  "opaque": 83,
+  "opaque_lost_base": 5,
+  "opaque_lost_gloss": 5,
+  "broken": 8,
+  "broken_fired": 6,
+  "repaired": 6,
+  "broken_not_fired": 2,
+  "lost_both": 1,
+  "mcnemar_p": 0.7905,
+  "ctrl_literal_net_wilson": [
+   0.417,
+   0.848
+  ],
+  "ctrl_literal_M_mcnemar_p": 0.25,
+  "ctrl_not_idiom_net_wilson": [
+   0.208,
+   0.591
+  ],
+  "ctrl_not_idiom_M_mcnemar_p": 1.0,
+  "L_mcnemar_p": 0.1221,
+  "broken_rate_wilson": [
+   0.019,
+   0.07
+  ]
+ },
+ "gemini_source_use": {
+  "figurative": 220,
+  "not_idiom": 42,
+  "literal": 18
+ },
+ "gemini_transparent_share": 0.364,
+ "gemini_identical_string_consistency_within_pass": {
+  "pairs": 703,
+  "same_labels": 703
+ },
+ "gemini_glossary_deepl_classic": {
+  "fig_with_entry": 205,
+  "fired": 167,
+  "fired_base": 24,
+  "L_up": 8,
+  "L_down": 4,
+  "broken": 21,
+  "broken_fired": 19,
+  "opaque": 145,
+  "opaque_lost_base": 5,
+  "opaque_lost_gloss": 19,
+  "fig_no_entry": 15,
+  "ctrl_not_idiom": 39,
+  "ctrl_not_idiom_changed": 27,
+  "ctrl_not_idiom_fired_gloss": 27,
+  "ctrl_not_idiom_fired_base": 7,
+  "ctrl_not_idiom_fired_net": 20,
+  "ctrl_not_idiom_wrong_base": 0,
+  "ctrl_not_idiom_wrong_gloss": 8,
+  "ctrl_not_idiom_M_broken": 8,
+  "ctrl_not_idiom_M_repaired": 0,
+  "ctrl_literal": 12,
+  "ctrl_literal_changed": 11,
+  "ctrl_literal_fired_gloss": 12,
+  "ctrl_literal_fired_base": 2,
+  "ctrl_literal_fired_net": 10,
+  "ctrl_literal_wrong_base": 0,
+  "ctrl_literal_wrong_gloss": 7,
+  "ctrl_literal_M_broken": 7,
+  "ctrl_literal_M_repaired": 0,
+  "broken_not_fired": 2,
+  "repaired": 6,
+  "lost_both": 1,
+  "mcnemar_p": 0.0059,
+  "ctrl_literal_net_wilson": [
+   0.552,
+   0.953
+  ],
+  "ctrl_literal_M_mcnemar_p": 0.0156,
+  "ctrl_not_idiom_net_wilson": [
+   0.362,
+   0.661
+  ],
+  "ctrl_not_idiom_M_mcnemar_p": 0.0078,
+  "L_mcnemar_p": 0.3877,
+  "broken_rate_wilson": [
+   0.068,
+   0.152
+  ]
+ },
+ "gemini_glossary_deepl_nextgen": {
+  "fig_with_entry": 205,
+  "fired": 167,
+  "fired_base": 24,
+  "L_up": 8,
+  "L_down": 3,
+  "broken": 20,
+  "broken_fired": 19,
+  "opaque": 145,
+  "opaque_lost_base": 5,
+  "opaque_lost_gloss": 19,
+  "fig_no_entry": 15,
+  "ctrl_not_idiom": 39,
+  "ctrl_not_idiom_changed": 30,
+  "ctrl_not_idiom_fired_gloss": 27,
+  "ctrl_not_idiom_fired_base": 7,
+  "ctrl_not_idiom_fired_net": 20,
+  "ctrl_not_idiom_wrong_base": 1,
+  "ctrl_not_idiom_wrong_gloss": 8,
+  "ctrl_not_idiom_M_broken": 7,
+  "ctrl_not_idiom_M_repaired": 0,
+  "ctrl_literal": 12,
+  "ctrl_literal_changed": 11,
+  "ctrl_literal_fired_gloss": 12,
+  "ctrl_literal_fired_base": 2,
+  "ctrl_literal_fired_net": 10,
+  "ctrl_literal_wrong_base": 0,
+  "ctrl_literal_wrong_gloss": 7,
+  "ctrl_literal_M_broken": 7,
+  "ctrl_literal_M_repaired": 0,
+  "repaired": 6,
+  "broken_not_fired": 1,
+  "lost_both": 1,
+  "mcnemar_p": 0.0094,
+  "ctrl_literal_net_wilson": [
+   0.552,
+   0.953
+  ],
+  "ctrl_literal_M_mcnemar_p": 0.0156,
+  "ctrl_not_idiom_net_wilson": [
+   0.362,
+   0.661
+  ],
+  "ctrl_not_idiom_M_mcnemar_p": 0.0156,
+  "L_mcnemar_p": 0.2266,
+  "broken_rate_wilson": [
+   0.064,
+   0.146
+  ]
+ },
+ "haiku_minimal_pairs": {
+  "n": 80,
+  "L_acc": 0.912,
+  "M_acc": 0.975,
+  "both_acc": 0.887
+ },
+ "gemini_minimal_pairs": {
+  "n": 80,
+  "L_acc": 0.988,
+  "M_acc": 0.975,
+  "both_acc": 0.975
+ },
+ "agree_haiku_gemini": {
+  "L": {
+   "n": 1400,
+   "raw": 0.939,
+   "pos_agree": 0.525,
+   "kappa": 0.497,
+   "AC1": 0.931,
+   "prev_a": 0.086,
+   "prev_b": 0.041
+  },
+  "M": {
+   "n": 1400,
+   "raw": 0.922,
+   "pos_agree": 0.958,
+   "kappa": 0.343,
+   "AC1": 0.912,
+   "prev_a": 0.943,
+   "prev_b": 0.931
+  },
+  "use_same": 259
+ },
+ "consensus_haiku_gemini": {
+  "n_figurative_both": 219,
+  "n_opaque_both": 79,
+  "rows": [
+   {
+    "system": "deepl_classic",
+    "judge": "haiku",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "deepl_classic",
+    "judge": "gemini",
+    "own_family": false,
+    "LTE_opaque": "0/79",
+    "LTE_opaque_wilson": [
+     0,
+     0.046
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "deepl_classic",
+    "judge": "both",
+    "own_family": false,
+    "LTE_opaque": "0/79",
+    "LTE_opaque_wilson": [
+     0,
+     0.046
+    ],
+    "lost": "4/219",
+    "lost_wilson": [
+     0.007,
+     0.046
+    ]
+   },
+   {
+    "system": "deepl_classic_gloss",
+    "judge": "haiku",
+    "own_family": false,
+    "LTE_opaque": "2/79",
+    "LTE_opaque_wilson": [
+     0.007,
+     0.088
+    ],
+    "lost": "11/219",
+    "lost_wilson": [
+     0.028,
+     0.088
+    ]
+   },
+   {
+    "system": "deepl_classic_gloss",
+    "judge": "gemini",
+    "own_family": false,
+    "LTE_opaque": "2/79",
+    "LTE_opaque_wilson": [
+     0.007,
+     0.088
+    ],
+    "lost": "22/219",
+    "lost_wilson": [
+     0.067,
+     0.147
+    ]
+   },
+   {
+    "system": "deepl_classic_gloss",
+    "judge": "both",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "8/219",
+    "lost_wilson": [
+     0.019,
+     0.07
+    ]
+   },
+   {
+    "system": "deepl_nextgen",
+    "judge": "haiku",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "deepl_nextgen",
+    "judge": "gemini",
+    "own_family": false,
+    "LTE_opaque": "0/79",
+    "LTE_opaque_wilson": [
+     0,
+     0.046
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "deepl_nextgen",
+    "judge": "both",
+    "own_family": false,
+    "LTE_opaque": "0/79",
+    "LTE_opaque_wilson": [
+     0,
+     0.046
+    ],
+    "lost": "4/219",
+    "lost_wilson": [
+     0.007,
+     0.046
+    ]
+   },
+   {
+    "system": "deepl_nextgen_gloss",
+    "judge": "haiku",
+    "own_family": false,
+    "LTE_opaque": "2/79",
+    "LTE_opaque_wilson": [
+     0.007,
+     0.088
+    ],
+    "lost": "9/219",
+    "lost_wilson": [
+     0.022,
+     0.076
+    ]
+   },
+   {
+    "system": "deepl_nextgen_gloss",
+    "judge": "gemini",
+    "own_family": false,
+    "LTE_opaque": "2/79",
+    "LTE_opaque_wilson": [
+     0.007,
+     0.088
+    ],
+    "lost": "21/219",
+    "lost_wilson": [
+     0.064,
+     0.142
+    ]
+   },
+   {
+    "system": "deepl_nextgen_gloss",
+    "judge": "both",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "haiku55",
+    "judge": "haiku",
+    "own_family": true,
+    "LTE_opaque": "2/79",
+    "LTE_opaque_wilson": [
+     0.007,
+     0.088
+    ],
+    "lost": "7/219",
+    "lost_wilson": [
+     0.016,
+     0.064
+    ]
+   },
+   {
+    "system": "haiku55",
+    "judge": "gemini",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "8/219",
+    "lost_wilson": [
+     0.019,
+     0.07
+    ]
+   },
+   {
+    "system": "haiku55",
+    "judge": "both",
+    "own_family": false,
+    "LTE_opaque": "1/79",
+    "LTE_opaque_wilson": [
+     0.002,
+     0.068
+    ],
+    "lost": "4/219",
+    "lost_wilson": [
+     0.007,
+     0.046
+    ]
+   }
+  ]
+ }
+}
