@@ -1,6 +1,6 @@
-# Spoken idioms in machine translation
+# Do machine translators take idioms literally?
 
-Code, item identifiers, glossary and results for: Peter Pang (2026). *Spoken idioms in machine translation: literal errors are rare, and a dictionary-built glossary does not help.*
+Code, item identifiers, glossary and results for: Peter Pang (2026). *Do machine translators take idioms literally? The most-heard spoken idioms in Chinese, Japanese, Korean and English, with a glossary test.*
 
 **Links**
 - Preprint (Zenodo): https://doi.org/10.5281/zenodo.24925496

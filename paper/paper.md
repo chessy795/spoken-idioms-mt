@@ -1,7 +1,7 @@
 ---
-title: "Spoken idioms in machine translation: literal errors are rare, and a dictionary-built glossary does not help"
+title: "Do machine translators take idioms literally? The most-heard spoken idioms in Chinese, Japanese, Korean and English, with a glossary test"
 author: "Peter Pang, Independent Researcher, Hong Kong, ORCID 0009-0006-5503-0604"
-date: "Preprint v1.0, December 2026, not peer reviewed. Correspondence through the ORCID profile above."
+date: "Preprint v1.1, December 2026, not peer reviewed. Correspondence through the ORCID profile above."
 ---
 
 # Abstract

@@ -1,5 +1,5 @@
 {
- "title": "Spoken idioms in machine translation: literal errors are rare, and a dictionary-built glossary does not help (code and data)",
+ "title": "Do machine translators take idioms literally? The most-heard spoken idioms in Chinese, Japanese, Korean and English, with a glossary test (code and data)",
  "upload_type": "dataset",
  "description": "<p>Code, item identifiers, glossary and results for the preprint.</p><p>Idiom translation is usually tested on idioms sampled from dictionaries or written corpora. We test it on the idioms people most often say. We took the most-heard idioms in Mandarin Chinese, Japanese, Korean and English from YouTube speech-frequency norms, 70 per language. Each appears in a real manually captioned YouTube line (YODAS), giving 280 items. We translated each line (zh/ja/ko→en, en→zh) with DeepL, with and without caption context and with a glossary of dictionary meanings, with Google Cloud Translation (NMT), with Claude Haiku 5.5 and with three small local translation models. There are no reference translations. Two judges from different model families (Claude Haiku 5.5 and Gemini 4 Hydrogen), both pre-audited on minimal pairs, labelled every output for literalness and meaning loss. Claude Opus 5.5 adjudicated their disagreements. Literal-and-wrong translations were rare, at 0 to 7 of 223 figurative uses per system. Meaning loss ranged from 3 of 223 (DeepL) to 29 of 223 (a 2B local model). Two local models lost meaning significantly more often than DeepL after Holm correction, and the 2B model lost more than its 8B sibling. A DeepL glossary built automatically from dictionary entries repaired 3 of DeepL's 4 meaning errors but broke 12 correct translations (exact McNemar p ≈ 0.04–0.06). Without the four entries a mechanical check flags (domain tags, placeholders) it is 3 vs 10 (p = 0.09). The breakage came from definition-style entries pasted verbatim and from wrong-sense entries. The glossary also fired on literal uses of the same words. We release item IDs, code, labels and numbers, but no caption text.</p><p>No caption text and no raw system outputs are included. Code is MIT; data and results are CC BY-SA 4.0 (dictionary strings keep their source licences, see README).</p>",
  "creators": [
@@ -24,7 +24,7 @@
   "Korean"
  ],
  "language": "eng",
- "version": "1.0.0",
+ "version": "1.1.0",
  "related_identifiers": [
   {
    "identifier": "https://github.com/chessy795/spoken-idioms-mt",
